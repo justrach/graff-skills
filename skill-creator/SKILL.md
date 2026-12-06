@@ -5,9 +5,9 @@ description: Create, improve, or test a graff skill (a SKILL.md playbook). Use w
 
 # Creating a graff skill
 
-A skill is a markdown playbook the harness discovers on disk and loads on
-demand. Only its name and description sit in the system prompt; the body stays
-on disk until the `skill` tool loads it. That split is the whole point: the
+A skill is a markdown playbook graff and the CodeGraff app discover on disk and
+load on demand. Only its name and description sit in the system prompt; the body
+stays on disk until the `skill` tool loads it. That split is the whole point: the
 catalog line stays cheap, and the detail arrives when a task needs it.
 
 Your job with this skill is to find where the user is in this loop and carry
@@ -38,12 +38,13 @@ Confirm your understanding in a sentence or two before writing.
 | Location | Scope |
 | --- | --- |
 | `.harness/skills/` | this project, checked in with the repo |
-| `~/.harness/skills/` | you, in every project |
+| `~/.harness/skills/` | you, in every project (graff and the CodeGraff app) |
+| `~/.codegraff/skills/` | graff, every project |
 | `.claude/skills/`, `~/.claude/skills/` | read as-is, for Claude Code compatibility |
 
-Precedence, lowest to highest: bundled, `~/.claude/skills`, `~/.harness/skills`,
-`.claude/skills`, `.harness/skills`. A project skill shadows a personal skill of
-the same name, which shadows a bundled one.
+Precedence, lowest to highest: bundled, `~/.claude/skills`, `~/.codegraff/skills`,
+`~/.harness/skills`, `.claude/skills`, `.harness/skills`. A project skill shadows
+a personal skill of the same name, which shadows a bundled one.
 
 Two layouts, both valid:
 
