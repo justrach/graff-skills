@@ -1,17 +1,20 @@
 # graff-skills
 
-A public catalog of Agent Skills (`SKILL.md` playbooks) for [Codegraff](https://github.com/justrach/codegraff).
+A public catalog of Agent Skills (`SKILL.md` playbooks) for [graff](https://github.com/justrach/codegraff) and the CodeGraff app.
 
-This is not a second copy of the harness. Each folder is one skill. The harness already loads skills from personal and project directories; clone or copy a folder there.
+Each folder is one skill. graff and the CodeGraff app already load skills from personal and project directories. Clone or copy a folder there.
 
 ## Install
 
-Personal (every project):
+Personal, for graff:
 
 ```sh
 git clone https://github.com/justrach/graff-skills.git
-cp -R graff-skills/mcp-setup ~/.graff/skills/mcp-setup
+mkdir -p ~/.codegraff/skills
+cp -R graff-skills/mcp-setup ~/.codegraff/skills/mcp-setup
 ```
+
+The CodeGraff app still reads `~/.harness/skills`. Copy the same folder there if that is the directory you already use.
 
 This project only:
 
@@ -25,3 +28,5 @@ A skill is a directory with a `SKILL.md`. Frontmatter needs `name` and `descript
 ## Template
 
 Copy `_template/` and fill in the frontmatter plus the steps a future session would otherwise forget.
+
+by Standard Harness

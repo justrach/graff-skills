@@ -1,6 +1,6 @@
 ---
 name: mcp
-description: Add, connect, or invoke an MCP server in this workspace — use when the user says "using the MCP skill", asks to add/connect/enable/turn on an MCP, pastes an MCP URL or npx package, or wants DeepWiki/Mobbin tools this session.
+description: Add, connect, or invoke an MCP server in this workspace. Use when the user says "using the MCP skill", asks to add/connect/enable/turn on an MCP, pastes an MCP URL or npx package, or wants DeepWiki/Mobbin tools this session.
 ---
 
 # Add and invoke an MCP server
@@ -29,7 +29,7 @@ graff mcp add <name> --env KEY=VALUE -- <command> [args...]
 is `graff mcp login <name>`.
 
 4. Connect **this** session. Editing the file does not attach tools to the
-   running harness. Ask the user to run one of:
+   running session. Ask the user to run one of:
 
 ```
 /mcp add <name> --url <URL>
